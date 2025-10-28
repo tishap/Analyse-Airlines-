@@ -1,4 +1,4 @@
-Flights Analysis
+##Flights Analysis
 This repository contains the flights_analysis.ipynb notebook, designed to analyze commercial flight data, explore pricing trends, and visualize factors influencing air ticket costs in India.
 
 Overview
